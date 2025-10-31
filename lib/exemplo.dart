@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 
 class exemplo extends StatelessWidget {
@@ -9,7 +8,6 @@ class exemplo extends StatelessWidget {
     return Center(
       child: Column(
         mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-        textDirection: TextDirection.ltr,
         children: [
           Text(
             'Hello World',
@@ -28,6 +26,10 @@ class exemplo extends StatelessWidget {
               ),
             ),
           ),
+
+
+
+
         ],
       ),
     );

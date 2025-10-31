@@ -1,3 +1,4 @@
+
 import 'dart:io';
 import 'package:flutter/services.dart';
 import 'package:path/path.dart';
@@ -10,7 +11,7 @@ class DatabaseHelper {
   static Database? db;
 
   static Future<Database> getDatabase() async{
-    if(db != null) return db!;
+    if (db != null) return db!;
 
     Directory pastaBanco = await getApplicationDocumentsDirectory();
     String caminho = join(pastaBanco.path, nomeBanco);
@@ -21,5 +22,5 @@ class DatabaseHelper {
     }
     db = await openDatabase(caminho);
     return db!;
+    }
   }
-}
