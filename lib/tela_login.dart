@@ -1,10 +1,10 @@
 
-import 'package:testefluttergodoy/banco/usuarioDAO.dart';
 import 'package:testefluttergodoy/exemplo.dart';
 import 'package:testefluttergodoy/home.dart';
 import 'package:flutter/material.dart';
+import 'banco/usuarioDAO.dart';
+import 'home.dart';
 
-import 'package:testefluttergodoy/banco/usuarioDAO.dart';
 class telaLogin extends StatefulWidget{
   @override
   State<telaLogin> createState() => telaLoginState();
@@ -12,16 +12,14 @@ class telaLogin extends StatefulWidget{
 }
 
 class telaLoginState extends State<telaLogin>{
-
   final TextEditingController usuarioController = TextEditingController();
   final TextEditingController senhaController = TextEditingController();
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text('Meu Ifood'),
-        backgroundColor: Colors.yellow
+          title: Text('Coisa app'),
+          backgroundColor: Colors.yellow
       ),
 
       body: Container(
@@ -73,26 +71,25 @@ class telaLoginState extends State<telaLogin>{
               height: 30,
             ),
 
-            ElevatedButton(onPressed: ()async{
-
+            ElevatedButton(onPressed: () async{
               final sucesso = await UsuarioDAO.autenticar(usuarioController.text, senhaController.text);
-
               if(sucesso){
                 Navigator.push(context,
-                MaterialPageRoute(builder: (context) => telaHome())
+                    MaterialPageRoute(builder: (context) => telaHome())
                 );
 
-                //print("Existe ***********");
               }else{
-                //print("Invalido ---------------");
                 ScaffoldMessenger.of(context).showSnackBar(
-                  SnackBar(content: Text('Usuário e/ou senha inválida.'),
-                    backgroundColor: Colors.red,
+                    SnackBar(
+                      content: Text('Usuario e/ou senha inválido.',
+                          style: TextStyle(color: Colors.black, fontSize: 18)),
+                      backgroundColor: Colors.yellowAccent,
 
-                  )
+
+
+                    )
                 );
               }
-
             }, child: Text('Entrar'))
 
           ],

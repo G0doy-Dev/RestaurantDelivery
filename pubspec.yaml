@@ -65,6 +65,21 @@ flutter:
   assets:
     - assets/logo.png
     - assets/Solucao_Completa.db
+    - assets/banpt.png
+    - assets/banara.png
+    - assets/banfran.png
+    - assets/logo1.png
+    - assets/banmexico.png
+    - assets/burg.png
+    - assets/coisa.png
+    - assets/macarrao.png
+    - assets/arabe.png
+    - assets/taco.png
+    - assets/restarab.png
+    - assets/herois.png
+    - assets/mexican.png
+    - assets/fran.png
+    - assets/banner.png
   #   - images/a_dot_burr.jpeg
   #   - images/a_dot_ham.jpeg
 
